@@ -1,0 +1,41 @@
+# Data directories
+data/
+rdata/
+figures/
+tables/
+model_data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.tar.gz
+*.zip
+
+# Original notebooks (we only need github-code.ipynb)
+Step*.ipynb
+Figures*.ipynb
+Tables.ipynb
+
+# Temporary files
+*.tmp
+*.log
+depmap_expr_colnames.txt
+
